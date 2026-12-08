@@ -2,7 +2,7 @@ name: Refresh Ratings
 
 on:
   schedule:
-    - cron: '0 14 * * *'  # 6am PT (UTC-8) daily
+    - cron: '0 14 */3 * *'  # 6am PT (UTC-8) every 3 days — ~11 runs/month keeps Places API under the free tier
   workflow_dispatch:       # allows manual trigger from GitHub UI
 
 permissions:
