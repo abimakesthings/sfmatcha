@@ -387,6 +387,8 @@
   }
 
   .map-header {
+    align-self: stretch;
+    padding-left: 16px; /* 20px section + 16px = the hero title's left edge */
     align-items: flex-start;
     text-align: left;
   }
