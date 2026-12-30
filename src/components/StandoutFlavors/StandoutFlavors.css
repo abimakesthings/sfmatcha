@@ -181,7 +181,7 @@
   }
 
   .flavors-inner {
-    width: 100%;
+    width: 520px; /* two cards + gap, so the heading lines up with them */
   }
 
   .flavors-grid {
@@ -225,7 +225,7 @@
   }
 
   .flavors-header {
-    padding-left: 20px;
+    padding-left: 36px; /* hero title's left edge */
   }
 
   .flavors-grid {
@@ -236,8 +236,8 @@
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
     gap: 20px;
-    padding: 24px 24px 40px;
-    scroll-padding-left: 24px;
+    padding: 24px 24px 40px 36px;
+    scroll-padding-left: 36px;
     width: 100%;
     box-sizing: border-box;
   }
