@@ -20,7 +20,7 @@ export default function TopTenSpots() {
           <h2 className='top-ten-title'>top rated</h2>
           <h2 className='top-ten-subheading'>matcha spots</h2>
         </div>
-        <p className='subtitle'>matcha-first spots with 30+ reviews, ranked by rating then reviews</p>
+        <p className='subtitle'>matcha-first spots with 50+ reviews, ranked by rating then review count</p>
         <p className='data-freshness'>{formatFreshness(spotsLastUpdated)}</p>
       </div>
       <div className='top-ten-list'>

@@ -1,7 +1,7 @@
 import spots from '../data/spots.json'
 
 export const topTen = [...spots]
-  .filter(s => s.matchaFocus !== false && s.reviewCount >= 30) // too few reviews to rank
+  .filter(s => s.matchaFocus !== false && s.reviewCount >= 50) // too few reviews to rank
   .sort((a, b) => b.rating - a.rating || b.reviewCount - a.reviewCount)
   .slice(0, 10)
 
